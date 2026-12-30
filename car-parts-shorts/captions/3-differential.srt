@@ -1,0 +1,175 @@
+1
+00:00:00,000 --> 00:00:01,200
+Turn one corner,
+
+2
+00:00:01,200 --> 00:00:02,800
+and your outside wheel
+
+3
+00:00:02,800 --> 00:00:04,800
+travels about eight feet farther
+
+4
+00:00:04,800 --> 00:00:06,400
+than your inside wheel.
+
+5
+00:00:06,400 --> 00:00:08,000
+If one solid axle
+
+6
+00:00:08,000 --> 00:00:08,800
+joined them,
+
+7
+00:00:08,800 --> 00:00:10,800
+a tire would have to
+
+8
+00:00:10,800 --> 00:00:12,000
+skid or hop
+
+9
+00:00:12,000 --> 00:00:13,200
+through every turn.
+
+10
+00:00:13,200 --> 00:00:14,800
+The fix is hiding
+
+11
+00:00:14,800 --> 00:00:16,400
+in this metal lump:
+
+12
+00:00:16,400 --> 00:00:17,200
+the differential.
+
+13
+00:00:17,200 --> 00:00:18,400
+The engine turns
+
+14
+00:00:18,400 --> 00:00:20,000
+a small pinion gear.
+
+15
+00:00:20,000 --> 00:00:21,200
+The pinion turns
+
+16
+00:00:21,200 --> 00:00:22,800
+this big ring gear.
+
+17
+00:00:22,800 --> 00:00:24,400
+But the ring gear
+
+18
+00:00:24,400 --> 00:00:25,200
+isn't fixed
+
+19
+00:00:25,200 --> 00:00:26,400
+to your wheels.
+
+20
+00:00:26,400 --> 00:00:28,000
+It spins a cage.
+
+21
+00:00:28,000 --> 00:00:29,200
+Inside that cage,
+
+22
+00:00:29,200 --> 00:00:30,800
+small spider gears sit
+
+23
+00:00:30,800 --> 00:00:32,400
+between the two axles.
+
+24
+00:00:32,400 --> 00:00:33,200
+Drive straight,
+
+25
+00:00:33,200 --> 00:00:34,800
+and the spider gears
+
+26
+00:00:34,800 --> 00:00:36,800
+don't spin on their pin.
+
+27
+00:00:36,800 --> 00:00:38,000
+Everything turns together.
+
+28
+00:00:38,000 --> 00:00:38,800
+Now turn.
+
+29
+00:00:38,800 --> 00:00:40,000
+The spider gears
+
+30
+00:00:40,000 --> 00:00:40,800
+start rolling.
+
+31
+00:00:40,800 --> 00:00:42,000
+One wheel slows,
+
+32
+00:00:42,000 --> 00:00:44,000
+and the other speeds up
+
+33
+00:00:44,000 --> 00:00:45,600
+by the same amount.
+
+34
+00:00:45,600 --> 00:00:47,200
+But there's a catch.
+
+35
+00:00:47,200 --> 00:00:48,400
+Put one wheel
+
+36
+00:00:48,400 --> 00:00:49,200
+on ice,
+
+37
+00:00:49,200 --> 00:00:50,800
+and it spins uselessly
+
+38
+00:00:50,800 --> 00:00:52,000
+while the other
+
+39
+00:00:52,000 --> 00:00:52,800
+barely pushes.
+
+40
+00:00:52,800 --> 00:00:54,400
+That's why some cars
+
+41
+00:00:54,400 --> 00:00:55,200
+add clutches
+
+42
+00:00:55,200 --> 00:00:56,800
+that fight the difference.
+
+43
+00:00:56,800 --> 00:00:58,400
+All so you can
+
+44
+00:00:58,400 --> 00:00:59,600
+turn one corner.
