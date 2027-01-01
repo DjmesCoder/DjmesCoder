@@ -1,0 +1,57 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: C,Inter Display,108,&H00FFFFFF,&H00000000,&H80000000,-1,1,7,3,2,70,70,560,1
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:00.00,0:00:01.02,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}This wheel can spin
+Dialogue: 0,0:00:01.02,0:00:02.53,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}200,000{\c&HFFFFFF&} times
+Dialogue: 0,0:00:02.53,0:00:03.32,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}a minute,
+Dialogue: 0,0:00:03.55,0:00:04.15,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}and it runs
+Dialogue: 0,0:00:04.15,0:00:05.16,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}on {\c&H1A8CFF&}garbage.{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.43,0:00:06.15,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}The garbage is
+Dialogue: 0,0:00:06.15,0:00:07.22,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}your {\c&H1A8CFF&}exhaust.{\c&HFFFFFF&}
+Dialogue: 0,0:00:07.46,0:00:08.04,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Every time
+Dialogue: 0,0:00:08.04,0:00:09.03,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}a cylinder fires,
+Dialogue: 0,0:00:09.03,0:00:10.55,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}hot gas{\c&HFFFFFF&} blasts out.
+Dialogue: 0,0:00:11.01,0:00:11.47,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Most cars
+Dialogue: 0,0:00:11.47,0:00:12.61,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}throw it away.{\c&HFFFFFF&}
+Dialogue: 0,0:00:12.86,0:00:13.67,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}A turbo aims it
+Dialogue: 0,0:00:13.67,0:00:14.95,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}at this {\c&H1A8CFF&}turbine.{\c&HFFFFFF&}
+Dialogue: 0,0:00:15.16,0:00:16.04,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}One {\c&H1A8CFF&}steel shaft{\c&HFFFFFF&}
+Dialogue: 0,0:00:16.04,0:00:16.61,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}connects it
+Dialogue: 0,0:00:16.61,0:00:17.85,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}to a second wheel,
+Dialogue: 0,0:00:17.94,0:00:18.62,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}in a completely
+Dialogue: 0,0:00:18.62,0:00:19.78,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}separate{\c&HFFFFFF&} chamber.
+Dialogue: 0,0:00:19.99,0:00:20.52,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}That shaft
+Dialogue: 0,0:00:20.52,0:00:22.03,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}barely{\c&HFFFFFF&} touches metal.
+Dialogue: 0,0:00:22.18,0:00:23.08,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}It {\c&H1A8CFF&}floats on oil{\c&HFFFFFF&}
+Dialogue: 0,0:00:23.08,0:00:24.37,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}thinner than a hair.
+Dialogue: 0,0:00:24.59,0:00:25.26,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}The cold wheel
+Dialogue: 0,0:00:25.26,0:00:26.22,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}sucks in {\c&H1A8CFF&}fresh air{\c&HFFFFFF&}
+Dialogue: 0,0:00:26.22,0:00:27.58,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}and crams it together.
+Dialogue: 0,0:00:27.77,0:00:28.58,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}But squeezing air
+Dialogue: 0,0:00:28.58,0:00:29.54,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}heats it up.{\c&HFFFFFF&}
+Dialogue: 0,0:00:29.84,0:00:30.31,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}So it runs
+Dialogue: 0,0:00:30.31,0:00:31.70,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}through an {\c&H1A8CFF&}intercooler,{\c&HFFFFFF&}
+Dialogue: 0,0:00:31.70,0:00:32.52,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}which {\c&H1A8CFF&}cools it{\c&HFFFFFF&}
+Dialogue: 0,0:00:32.52,0:00:33.21,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}and packs in
+Dialogue: 0,0:00:33.21,0:00:34.61,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}even more {\c&H1A8CFF&}oxygen.{\c&HFFFFFF&}
+Dialogue: 0,0:00:35.04,0:00:35.65,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}More oxygen
+Dialogue: 0,0:00:35.65,0:00:36.95,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}burns more fuel.{\c&HFFFFFF&}
+Dialogue: 0,0:00:37.44,0:00:38.55,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Same engine,
+Dialogue: 0,0:00:38.55,0:00:39.54,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}{\c&H1A8CFF&}bigger punch.{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.05,0:00:40.75,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}Too much pressure
+Dialogue: 0,0:00:40.75,0:00:41.29,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}could {\c&H1A8CFF&}wreck{\c&HFFFFFF&}
+Dialogue: 0,0:00:41.29,0:00:42.02,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}the engine,
+Dialogue: 0,0:00:42.02,0:00:43.39,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}so a {\c&H1A8CFF&}tiny gate{\c&HFFFFFF&} opens
+Dialogue: 0,0:00:43.39,0:00:44.38,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}and lets exhaust
+Dialogue: 0,0:00:44.38,0:00:45.74,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}skip the turbine.
+Dialogue: 0,0:00:46.01,0:00:47.04,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}And that bigger punch
+Dialogue: 0,0:00:47.04,0:00:48.36,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}makes {\c&H1A8CFF&}more exhaust,{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.36,0:00:49.20,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}which spins the wheel
+Dialogue: 0,0:00:49.20,0:00:50.42,C,{\fscx88\fscy88\t(0,90,\fscx100\fscy100)}that runs on {\c&H1A8CFF&}garbage.{\c&HFFFFFF&}
