@@ -20,5 +20,6 @@ for i in np.unique(l[225:350,890:1000]):
 joint=(X-EX)**2+(Y-EY)**2<20**2
 b=a.copy(); b[nd.binary_dilation(arm,iterations=5)&~joint]=0; c=a.copy(); c[~(arm|(joint&op))]=0
 im=Image.fromarray(b.astype('uint8')); d=ImageDraw.Draw(im)   # clear eyes and mouth; drawn live
+d.rectangle((636,572,694,612),fill=im.getpixel((610,590)))  # old name tag, the 9GG logo goes here
 d.rectangle((558,332,708,428),fill='white'); d.rectangle((603,238,640,326),fill='white'); d.rectangle((692,228,730,316),fill='white')
 im.save('character/body.png'); Image.fromarray(c.astype('uint8')).save('character/arm.png')

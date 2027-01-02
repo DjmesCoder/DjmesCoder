@@ -75,11 +75,14 @@ const C=[[0,1.1,'Your car moves'],[1.1,1.75,'because of'],[1.75,3.1,'thousands o
 function caption(t){const q=C.find(q=>t>=q[0]&&t<q[1]);if(!q)return;const a=.9+.1*sm((t-q[0])/.12),p=q[2].split('*');g.save();g.translate(540,1500);g.scale(a,a);let z=70;const W=()=>{g.font=`900 ${z}px ${F}`;return p.reduce((s,x)=>s+g.measureText(x).width,0)};while(W()>880)z-=2;const w=W();rr(-w/2-46,-66,w+92,132,40,INK,0);let x=-w/2;p.forEach((s,i)=>{tx(s,x,4,z,i%2?'#FF5257':'#fff','left',900);g.font=`900 ${z}px ${F}`;x+=g.measureText(s).width});g.restore()}
 const load=u=>{const i=new Image();i.src=u;return i},IB=load(BODY),IA=load(ARM);window.ready=Promise.all([IB.decode(),IA.decode()]);
 const warp=T=>{let i=1;while(i<WARP.length-1&&T>WARP[i][0])i++;const[a,b]=WARP[i-1],[c2,d]=WARP[i];return lp(b,d,rg(T,a,c2))};
+// 9GG logo patch in character coordinates; un-mirrored when he is flipped
+function logo(x,y,w,rot,flip){const h=w*.5;g.save();g.translate(x,y);g.rotate(rot);if(flip)g.scale(-1,1);g.beginPath();g.roundRect(-w/2,-h/2,w,h,h*.24);fl('#fff');st(w*.06,'#000');
+ g.font=`italic 900 ${w*.43}px ${F}`;g.textBaseline='middle';g.textAlign='left';const a=g.measureText('9').width,b=g.measureText('GG').width,x0=-(a+b)/2-w*.01;g.fillStyle=RED;g.fillText('9',x0,h*.05);g.fillStyle='#000';g.fillText('GG',x0+a,h*.05);g.restore()}
 // T = real video time (voice), x = centre, y = feet
 function guy(T,x,y,h,o={}){const k=h/1199,e=i=>ENV[cl(Math.floor(i),0,ENV.length-1)],m=cl((e(T*30)+.6*e(T*30-1))/1.35),hop=o.hop||0;
  g.save();g.translate(x,y-hop*70);g.scale(o.flip?-k:k,k);const b=1+.012*Math.sin(T*5)+hop*.04;g.scale(2-b,b);g.rotate(.02*Math.sin(T*2.3));g.translate(-610,-1172);
  g.save();g.translate(772,672);g.rotate((o.wave?.2:.05)*Math.sin(T*(o.wave?9:3))+(o.aim||0));g.translate(-772,-672);g.drawImage(IA,0,0);g.restore();ci(772,672,11,'#000',0);
- g.drawImage(IB,0,0);
+ g.drawImage(IB,0,0);logo(512,138,158,-.42,o.flip);logo(617,636,166,.02,o.flip);
  const bl=(T%3.1)>2.95&&!o.wow?.12:1,z=o.wow?1.28:1,dx=o.look||0;
  for(const[ex,ey]of[[621,283],[711,272]]){g.beginPath();g.ellipse(ex+dx,ey,14*z,39*bl*z,0,0,2*P);fl('#000')}
  if(o.wow){g.beginPath();g.ellipse(637,382,34,40,0,0,2*P);fl('#000');g.beginPath();g.ellipse(637,400,20,16,0,0,2*P);fl('#E8695E')}
