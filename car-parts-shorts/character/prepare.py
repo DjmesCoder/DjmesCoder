@@ -3,6 +3,12 @@ from PIL import Image,ImageDraw
 import numpy as np
 from scipy import ndimage as nd
 a=np.array(Image.open('character/original.webp').convert('RGBA')).astype(float)
+# channel colours: blue overalls -> red, greys -> near black (shading kept)
+R,G,B=a[...,0].copy(),a[...,1].copy(),a[...,2].copy(); m=np.clip((B-R)/80,0,1)   # 0 = not blue, 1 = full overalls blue
+v=B/165
+for i,c in enumerate((228,30,34)): a[...,i]=a[...,i]*(1-m)+np.clip(c*v,0,255)*m
+grey=(abs(R-G)<14)&(abs(G-B)<14)&(R>35)&(R<110)
+a[grey,:3]*=.62
 l,_=nd.label(a[...,3]<128); head=nd.binary_dilation(l==l[300,500],iterations=5)
 al=a[...,3:]/255; w=a.copy(); w[...,:3]=a[...,:3]*al+255*(1-al); w[...,3]=255; a[head]=w[head]
 Image.fromarray(a.astype('uint8')).save('character/character.png')
