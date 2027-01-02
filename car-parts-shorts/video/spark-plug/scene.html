@@ -89,6 +89,14 @@ function guy(T,x,y,h,o={}){const k=h/1199,e=i=>ENV[cl(Math.floor(i),0,ENV.length
  else if(m<.14){g.beginPath();g.moveTo(572,350);g.quadraticCurveTo(636,402,696,350);st(11,'#000')}
  else{const d=lp(22,78,m);g.beginPath();g.moveTo(566,344);g.quadraticCurveTo(634,356,698,350);g.bezierCurveTo(686,350+d,590,350+d*1.2,566,344);g.closePath();fl('#000');g.save();g.clip();g.beginPath();g.ellipse(630,362+d*.72,42,d*.42,0,0,2*P);fl('#E8695E');g.restore();g.beginPath();g.moveTo(566,344);g.quadraticCurveTo(634,356,698,350);g.bezierCurveTo(686,350+d,590,350+d*1.2,566,344);g.closePath();st(9,'#000')}
  g.restore()}
+// subscribe gag, in real seconds: button pops up, he winds up, smacks it, tiny fires burst out
+const SUB=END-2.85,HIT=END-1.72,BX=640,BY=1290;
+function button(T){const a=pop(T,SUB);if(a<=0)return;const h=T-HIT,sq=h>0?Math.exp(-h*9)*Math.cos(h*26)*.32:0,on=h>0;
+ g.save();g.translate(BX,BY+62);g.scale(a*(1+sq*.35),a*(1-sq));g.translate(0,-62);rr(-285,-58,570,132,66,'#000',0);rr(-285,-68,570,126,63,on?'#16161A':RED,10);
+ if(on){g.save();g.translate(-222,-4);g.rotate(.45*Math.sin(h*34)*Math.exp(-h*2.2));g.beginPath();g.moveTo(-26,20);g.quadraticCurveTo(-18,8,-18,-8);g.bezierCurveTo(-18,-40,18,-40,18,-8);g.quadraticCurveTo(18,8,26,20);g.closePath();fl('#FFD23F');ci(0,28,7,'#FFD23F',0);g.restore();tx('SUBSCRIBED',18,-3,58,'#fff');ln([[228,-4],[239,9],[260,-20]],9,'#5FC98F')}
+ else tx('SUBSCRIBE',0,-3,72,'#fff');g.restore();
+ if(h>0&&h<.3)for(let i=0;i<9;i++){const q=P+i*P/8,d=70+h*420;ln([[445+Math.cos(q)*d*.6,1215+Math.sin(q)*d*.6],[445+Math.cos(q)*d,1215+Math.sin(q)*d]],11,'#FFC400')}}
+const swing=T=>T<SUB+.35?0:T<HIT-.13?-.55*sm(rg(T,SUB+.35,HIT-.3)):T<HIT?lp(-.55,1.5,rg(T,HIT-.13,HIT)):1.5*(1-sm(rg(T,HIT+.16,HIT+.5)));
 function highway(t){bg();cloud(250-(t*20)%200,330,1);cloud(760-(t*14)%200,440,1.2);g.save();g.translate(0,-200);hills(t,620);g.translate(600,1130);g.scale(.98,.98);car(0,0,t,7,true);g.restore();g.fillStyle='#7CCB8B';g.fillRect(0,1700,1080,220)}
 function draw(T){const t=warp(T);g.clearRect(0,0,1080,1920);
  if(t<8.1){highway(t);
@@ -96,7 +104,7 @@ function draw(T){const t=warp(T);g.clearRect(0,0,1080,1920);
   const a=pop(t,3.25);if(a>0){g.globalAlpha=.55*cl(a);g.fillStyle='#F3FBFF';g.fillRect(0,0,1080,1920);g.globalAlpha=1;const z=sm(rg(t,7.5,8.1));ci(540,760,430*a,'#FFF3C4',12);plug(540,1000,2.15*a*(1+z));if(t>4.2&&t<7.6)spark(540,1003,2.2*pop(t,4.2),t);if(t>5.7&&t<7.4){label('Spark plug',540,300,540,455,pop(t,5.75),'#FFE14D')}
    if(z>0){g.globalAlpha=z;bg('#D5EEFF','#F7FCFF');g.globalAlpha=1}}
  }else if(t>=35.75&&t<37.57){highway(t);}
- else if(t>=45.82){highway(t);const a=pop(t,47);if(a>0){g.save();g.translate(540,370);g.scale(.9*a,.9*a);rr(-330,-130,660,260,60,'#fff',12);tx('20x',0,-28,130,RED);tx('every second',0,76,58);g.restore()}if(t>49.2)for(let i=0;i<14;i++){const b=49.25+i*.07;flame(110+(i%7)*143,600+(i>6?115:0),.8*pop(t,b),t,i)}}
+ else if(t>=45.82){highway(t);const a=pop(t,47);if(a>0){g.save();g.translate(540,370);g.scale(.9*a,.9*a);rr(-330,-130,660,260,60,'#fff',12);tx('20x',0,-28,130,RED);tx('every second',0,76,58);g.restore()}for(let i=0;i<14;i++){const q=(T-HIT-i*.025)/.55;if(q>0){const k=1-(1-cl(q))**3;flame(lp(BX,110+(i%7)*143,k),lp(BY-60,600+(i>6?115:0),k)-90*Math.sin(cl(q)*P),.8*cl(q*3),t,i)}}}
  else{bg('#D5EEFF','#F7FCFF');
   CY=800;let ph=0,o={gas:true,burn:0,t},s=1,x=540,y=800;
   if(t<15.1){ph=2*sm(rg(t,12.9,15.0));o.gas=false}
@@ -116,7 +124,9 @@ function draw(T){const t=warp(T);g.clearRect(0,0,1080,1920);
   if(t>=37.57&&t<41.33)bike((t-37.57)*1.05*P,sm(rg(t,39,39.6)));
   if(t>=15.1&&t<20.38)step(1,'Breathe in',pop(t,15.15));else if(t>=20.38&&t<25.94)step(2,'Squeeze',pop(t,20.43));else if(t>=25.94&&t<33.9)step(3,'Spark!',pop(t,26),t<26.3);else if(t>=33.9&&t<35.75)step(3,'Push!',pop(t,33.95));else if(t>=41.33)step(4,'Smoke out',pop(t,41.4))}
  const zap=t>27.62&&t<28.9,hop=t>27.62&&t<28.25?Math.sin(rg(t,27.62,28.25)*P):t>35.9&&t<36.5?Math.sin(rg(t,35.9,36.5)*P):0;
- const left=t<8.1||(t>=35.75&&t<37.57)||t>=45.82,w=t<1.8||(t>35.75&&t<37.57)||t>49.3||[15.1,20.38,25.94,41.33].some(a=>t>a&&t<a+.9);
- if(left)guy(T,185,1425,610,{wave:w,hop,look:8});else guy(T,lp(1250,805+65*sm(rg(t,26.3,27.4))*(1-sm(rg(t,32.9,33.9))),t<9?sm(rg(t,8.1,8.6)):1),1425,590,{flip:1,wave:w,wow:zap,hop,look:6,aim:t>28.9&&t<31.6?.15:0});
+ const left=t<8.1||(t>=35.75&&t<37.57)||t>=45.82,w=t<1.8||(t>35.75&&t<37.57)||T>HIT+.55||[15.1,20.38,25.94,41.33].some(a=>t>a&&t<a+.9);
+ if(t>=45.82)button(T);
+ const hs=T>HIT-.42&&T<HIT?Math.sin(rg(T,HIT-.42,HIT)*P)*.75:T>HIT+.5&&T<HIT+.95?Math.sin(rg(T,HIT+.5,HIT+.95)*P)*.9:0;
+ if(left)guy(T,185,1425,610,{wave:w,hop:hop+hs,look:8,aim:T>SUB?swing(T):0});else guy(T,lp(1250,805+65*sm(rg(t,26.3,27.4))*(1-sm(rg(t,32.9,33.9))),t<9?sm(rg(t,8.1,8.6)):1),1425,590,{flip:1,wave:w,wow:zap,hop,look:6,aim:t>28.9&&t<31.6?.15:0});
  caption(t)}
 </script>

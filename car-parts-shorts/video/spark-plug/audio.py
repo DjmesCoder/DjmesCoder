@@ -21,6 +21,11 @@ add(31.8,noise(1.8,80,700)*ev(1.8,.5,.9),.16)
 t=T(.7);add(34.1,np.sin(2*np.pi*(55*t+8*(1-np.exp(-t*12))))*np.exp(-t*6),.35)
 add(42.7,noise(1.6,300,1600)*ev(1.6,.2,.8),.1)
 for a,d in((0,3.3),(35.75,1.82),(45.82,5.1)):add(a,noise(d,50,180)*ev(d,.3,.3)*(1+.5*np.sin(2*np.pi*11*T(d))),.07)
+# subscribe gag (real seconds)
+H=END-1.72;add(END-2.85,popp(),.24,False);add(H-.2,noise(.2,500,4000)*ev(.2,.15,.05),.1,False)
+t=T(.25);add(H,np.sin(2*np.pi*(90*t+9*(1-np.exp(-t*30))))*np.exp(-t*16),.4,False);add(H,noise(.06,1500,6000)*np.exp(-T(.06)*60),.14,False)
+for d0,f0 in((.12,1568),(.26,2093)):
+    t=T(.9);add(H+d0,(np.sin(2*np.pi*f0*t)+.35*np.sin(2*np.pi*f0*2.76*t)*np.exp(-t*9))*np.exp(-t*6),.07,False)
 with wave.open('sfx.wav','wb') as w:w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((np.clip(o,-1,1)*32767).astype('<i2').tobytes())
 src=open('scene.html').read();src=src[src.index('const C=[['):src.index('function caption')]
 f=lambda t:f"00:00:{int(t):02},{round(t%1*1000):03}"
