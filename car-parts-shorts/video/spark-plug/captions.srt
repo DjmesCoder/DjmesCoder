@@ -1,0 +1,139 @@
+1
+00:00:00,000 --> 00:00:01,100
+Your car moves
+
+2
+00:00:01,100 --> 00:00:01,750
+because of
+
+3
+00:00:01,750 --> 00:00:03,100
+thousands of tiny fires
+
+4
+00:00:03,200 --> 00:00:04,200
+And this little part
+
+5
+00:00:04,200 --> 00:00:05,600
+lights every single one!
+
+6
+00:00:05,670 --> 00:00:07,200
+It's called a spark plug
+
+7
+00:00:07,270 --> 00:00:08,800
+Let's look inside the engine
+
+8
+00:00:08,900 --> 00:00:10,500
+This is a cylinder
+
+9
+00:00:10,600 --> 00:00:12,500
+It's like a metal can
+
+10
+00:00:12,630 --> 00:00:13,500
+The piston inside
+
+11
+00:00:13,500 --> 00:00:15,000
+slides up and down
+
+12
+00:00:15,100 --> 00:00:16,600
+Step one
+
+13
+00:00:16,780 --> 00:00:18,000
+The piston goes down
+
+14
+00:00:18,000 --> 00:00:18,950
+and pulls in air
+
+15
+00:00:18,950 --> 00:00:20,300
+and a little bit of fuel
+
+16
+00:00:20,380 --> 00:00:21,900
+Step two
+
+17
+00:00:22,050 --> 00:00:23,500
+The piston comes back up
+
+18
+00:00:23,500 --> 00:00:25,850
+and squeezes it all into a tiny space
+
+19
+00:00:25,940 --> 00:00:27,500
+Step three
+
+20
+00:00:27,600 --> 00:00:28,800
+Zap!
+
+21
+00:00:28,970 --> 00:00:29,800
+The spark plug makes
+
+22
+00:00:29,800 --> 00:00:31,600
+a tiny bolt of lightning
+
+23
+00:00:31,690 --> 00:00:32,500
+The fuel burns
+
+24
+00:00:32,500 --> 00:00:33,800
+gets super hot
+
+25
+00:00:33,900 --> 00:00:35,600
+and pushes the piston down
+
+26
+00:00:35,800 --> 00:00:37,500
+That push moves your car!
+
+27
+00:00:37,570 --> 00:00:39,100
+The piston turns this crank
+
+28
+00:00:39,100 --> 00:00:40,050
+just like your legs turn
+
+29
+00:00:40,050 --> 00:00:41,300
+the pedals on a bike
+
+30
+00:00:41,330 --> 00:00:42,500
+Step four
+
+31
+00:00:42,650 --> 00:00:44,250
+The piston pushes the smoke out
+
+32
+00:00:44,300 --> 00:00:45,800
+and it all starts again
+
+33
+00:00:45,820 --> 00:00:47,000
+On the highway, this happens
+
+34
+00:00:47,000 --> 00:00:49,200
+about 20 times every second
+
+35
+00:00:49,260 --> 00:00:50,920
+That's a lot of tiny fires!
